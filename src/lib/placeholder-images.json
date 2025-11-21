@@ -1,3 +1,148 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Background image for the hero section",
+      "imageUrl": "https://images.unsplash.com/photo-1694487652603-18ee5406a88f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsdXNoJTIwZmFybXxlbnwwfHx8fDE3NjM3MTY1ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lush farm"
+    },
+    {
+      "id": "category-vegetables",
+      "description": "Image for the vegetables category",
+      "imageUrl": "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmcmVzaCUyMHZlZ2V0YWJsZXN8ZW58MHx8fHwxNzYzNzA2ODc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh vegetables"
+    },
+    {
+      "id": "category-fruits",
+      "description": "Image for the fruits category",
+      "imageUrl": "https://images.unsplash.com/photo-1715941872411-72f99e36709a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhc3NvcnRlZCUyMGZydWl0c3xlbnwwfHx8fDE3NjM3MTY1ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "assorted fruits"
+    },
+    {
+      "id": "category-dairy",
+      "description": "Image for the dairy category",
+      "imageUrl": "https://images.unsplash.com/photo-1552767059-ce182ead6c1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtaWxrJTIwY2hlZXNlfGVufDB8fHx8MTc2MzcwNzcxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "milk cheese"
+    },
+    {
+      "id": "category-meats",
+      "description": "Image for the meats category",
+      "imageUrl": "https://images.unsplash.com/photo-1690983321750-ad6f6d59a84b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyYXclMjBzdGVha3xlbnwwfHx8fDE3NjM2NjYxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "raw steak"
+    },
+    {
+      "id": "category-bakery",
+      "description": "Image for the bakery category",
+      "imageUrl": "https://images.unsplash.com/photo-1732565674273-44e3ba2823bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmcmVzaCUyMGJyZWFkfGVufDB8fHx8MTc2MzY3MTc4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh bread"
+    },
+    {
+      "id": "category-honey",
+      "description": "Image for the honey category",
+      "imageUrl": "https://images.unsplash.com/photo-1605880980331-20a711b27338?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob25leSUyMGphcnxlbnwwfHx8fDE3NjM2NTczODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "honey jar"
+    },
+    {
+      "id": "product-tomatoes",
+      "description": "Image for organic heirloom tomatoes",
+      "imageUrl": "https://images.unsplash.com/photo-1762756391347-cd0058dad5ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoZWlybG9vbSUyMHRvbWF0b2VzfGVufDB8fHx8MTc2MzY3MDc4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "heirloom tomatoes"
+    },
+    {
+      "id": "product-apples",
+      "description": "Image for crisp gala apples",
+      "imageUrl": "https://images.unsplash.com/photo-1507260385058-676ee3f043e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnYWxhJTIwYXBwbGVzfGVufDB8fHx8MTc2MzcxNjU4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gala apples"
+    },
+    {
+      "id": "product-eggs",
+      "description": "Image for farm fresh eggs",
+      "imageUrl": "https://images.unsplash.com/photo-1649935979972-3fd154eec948?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxicm93biUyMGVnZ3N8ZW58MHx8fHwxNzYzNzE2NTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brown eggs"
+    },
+    {
+      "id": "product-bread",
+      "description": "Image for artisanal sourdough bread",
+      "imageUrl": "https://images.unsplash.com/photo-1597604391235-a7429b4b350c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb3VyZG91Z2glMjBicmVhZHxlbnwwfHx8fDE3NjM2NjE5NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sourdough bread"
+    },
+    {
+      "id": "product-honey",
+      "description": "Image for local wildflower honey",
+      "imageUrl": "https://images.unsplash.com/photo-1663963603322-d51827492f69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob25leSUyMGphcnxlbnwwfHx8fDE3NjM2NTczODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "honey jar"
+    },
+    {
+      "id": "product-beef",
+      "description": "Image for grass-fed ground beef",
+      "imageUrl": "https://images.unsplash.com/photo-1700777279865-fbb065328a25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncm91bmQlMjBiZWVmfGVufDB8fHx8MTc2MzYzOTU2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ground beef"
+    },
+    {
+      "id": "product-strawberries",
+      "description": "Image for fresh strawberries",
+      "imageUrl": "https://images.unsplash.com/photo-1616690602454-882bbb363daa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmcmVzaCUyMHN0cmF3YmVycmllc3xlbnwwfHx8fDE3NjM2Njg0Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh strawberries"
+    },
+    {
+      "id": "product-kale",
+      "description": "Image for organic kale bunch",
+      "imageUrl": "https://images.unsplash.com/photo-1558810908-6df21d1ec741?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxrYWxlJTIwYnVuY2h8ZW58MHx8fHwxNzYzNzE2NTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kale bunch"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Avatar for testimonial 1",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MzY1NzY3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Avatar for testimonial 2",
+      "imageUrl": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2MzY4MjI4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Avatar for testimonial 3",
+      "imageUrl": "https://images.unsplash.com/photo-1525134479668-1bee5c7c6845?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzYzNjI2MjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "ai-avatar",
+      "description": "Avatar for the AI assistant",
+      "imageUrl": "https://images.unsplash.com/photo-1667986292516-f27450ae75a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb2JvdCUyMGZhY2V8ZW58MHx8fHwxNzYzNjQ5NDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robot face"
+    },
+    {
+      "id": "user-avatar",
+      "description": "Generic user avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1678654196067-05233daaca58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwaG90b3xlbnwwfHx8fDE3NjM3MTY1ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person photo"
+    },
+    {
+      "id": "farmer-avatar",
+      "description": "Generic farmer avatar for dashboard",
+      "imageUrl": "https://images.unsplash.com/photo-1715443973706-1dcbc81c6a93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYXJtZXIlMjBzbWlsaW5nfGVufDB8fHx8MTc2MzYyNjYwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farmer smiling"
+    },
+    {
+      "id": "customer-avatar1",
+      "description": "Avatar for a customer",
+      "imageUrl": "https://images.unsplash.com/photo-1678654196067-05233daaca58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwaG90b3xlbnwwfHx8fDE3NjM3MTY1ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person photo"
+    },
+    {
+      "id": "customer-avatar2",
+      "description": "Avatar for a customer",
+      "imageUrl": "https://images.unsplash.com/photo-1557053908-4793c484d06f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MzY1NzY3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "customer-avatar3",
+      "description": "Avatar for a customer",
+      "imageUrl": "https://images.unsplash.com/photo-1636377985931-898218afd306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM3MDc5ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    }
+  ]
 }
